@@ -86,4 +86,13 @@ yarn add ~/Documents/gitHub/jsonui/packages/react/jsonui-react-v0.8.0.tgz
 
 
 release with new github action:
+make sure the npm access token is still valid.
+for create: 
+    name: for github action
+    bypass 2 factor auth: yes
+    package access
+        permission: read write and publish
+        scope: @jsonui
+    expiration day: 90 days
+it need to run on main branch.
 ./scripts/release.sh
